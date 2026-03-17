@@ -1,0 +1,6 @@
+followers_1.json
+following.json
+not_following_back.txt
+
+# local dev artifacts
+.DS_Store
