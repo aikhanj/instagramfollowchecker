@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update this with your real domain when deployed.
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://instagramfollowchecker.vercel.app/sitemap.xml
